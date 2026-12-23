@@ -1,0 +1,9 @@
+{
+  "name": "ZENSENSI.BOT Ultimate",
+  "short_name": "ZENSENSI",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#e21b2d",
+  "description": "Sensitivity calibration, saved presets and safe device diagnostics."
+}
