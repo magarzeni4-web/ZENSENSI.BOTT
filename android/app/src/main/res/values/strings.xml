@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ZENSENSI.BOT</string>
+    <string name="title_activity_main">ZENSENSI.BOT</string>
+    <string name="package_name">com.zensensi.bot</string>
+    <string name="custom_url_scheme">com.zensensi.bot</string>
+</resources>
